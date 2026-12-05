@@ -21,7 +21,7 @@
 # ══════════════════════════════════════════════════════════════════════════
 
 # 载荷 sha256（= lyw-OS release roceos-payload-v2；内容一变就报错）
-ROCEOS_PAYLOAD_SHA256="e191a1cebafa488f1d18003e4ad46d1dc63d4c4fe53e04dde2a7e647edc52b12"
+ROCEOS_PAYLOAD_SHA256="7332f6770e688e56f988821dcff82f7ca8488535c73338cb127b59da5a06e047"
 
 function post_post_debootstrap_tweaks__lyw_rr_roceos() {
 	display_alert "Installing roceos web UI (NanoPi R5S)" "$EXTENSION" "info"
