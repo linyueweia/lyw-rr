@@ -20,12 +20,12 @@
 #           镜像内 /opt/roceos/roceos = 04c432c237eea90b…（2.9.x），且没有 version.json（未 OTA 过）。
 #           ⇒ 「跟官方当前版本」应以更新服务器/实机 OTA 后的版本为准，不是镜像里的版本。
 
-version: 3.0.17
+version: 3.0.18
 channel: stable_arm（设备显示「稳定版」）
 arch: arm64
-payload: roceos-payload-3.0.17
-payload_url: https://github.com/linyueweia/lyw-rr/releases/download/roceos-payload-3.0.17/roceos-payload.tar.gz
-payload_sha256: d49e80d2c82750fdcd2c97a2fea574f708e84d7f6d424dca1d2e19ac9d2b14ef
-roceos_sha256: 2048c54ee5844a6f08580ad059423d5f00528b5591087a90b5a0e43a1e60c163
-roceos_size: 81156456
-synced_from: http://update.roceos.com:14380/api/v1/updates/packages/roceos-v3.0.17-arm64.tar.gz
+payload: roceos-payload-3.0.18
+payload_url: https://github.com/linyueweia/lyw-rr/releases/download/roceos-payload-3.0.18/roceos-payload.tar.gz
+payload_sha256: fa005dd19a404623150c8831bf6fd509a4efe1cfce0c218970e17526ce34ab99
+roceos_sha256: 16351a49bebb172475306a4e0ec146d7a10d80b803a6ee1d928a010cc574af83
+roceos_size: 81222216
+synced_from: http://update.roceos.com:14380/api/v1/updates/packages/roceos-v3.0.18-arm64.tar.gz
